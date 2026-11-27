@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      # Optional. Leave empty for demo mode (the app fully works without a key).
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"

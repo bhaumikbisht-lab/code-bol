@@ -1,0 +1,22 @@
+# Secrets — never commit these
+.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local pitch-deck build venv (regenerate with generate_deck.py)
+pitch-deck/.venv/

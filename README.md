@@ -6,7 +6,7 @@ problem in Hindi / Hinglish, get working Python code, explained line by line in 
 One core flow, end to end.
 Not a full product — one flow that works.
 
-Team “The Traingle”: **Bhaumik Bisht, Shivani, Vinit**.
+Team “The Traingle”: **Bhaumik Bisht, Shivani Bomble, Vinit Jadhav**.
 
 ## The core flow
 

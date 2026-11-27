@@ -114,7 +114,7 @@ story += [
     Spacer(1, 10 * mm),
     Paragraph("Team \u201cThe Traingle\u201d", ParagraphStyle(
         "TeamH", parent=sBody, fontName="Helvetica-Bold", fontSize=13)),
-    Paragraph("Bhaumik Bisht  \u00b7  Shivani  \u00b7  Vinit", sBody),
+    Paragraph("Bhaumik Bisht  \u00b7  Shivani Bomble  \u00b7  Vinit Jadhav", sBody),
     Paragraph("November 2026", sSmall),
     PageBreak(),
 ]
@@ -304,9 +304,9 @@ story += [
       "detector in React + FastAPI + Gemini, which is live today, and an "
       "OpenCV Vision Agent in Python + OpenCV with 7/7 tests passing. "
       "Code Bol uses the same stack he has already shipped with."),
-    p("<b>Shivani</b> \u2014 teammate, working on the product and the "
+    p("<b>Shivani Bomble</b> \u2014 teammate, working on the product and the "
       "pilot with Bhaumik."),
-    p("<b>Vinit</b> \u2014 teammate, working on the product and the pilot "
+    p("<b>Vinit Jadhav</b> \u2014 teammate, working on the product and the pilot "
       "with Bhaumik."),
     p("We are the users we are building for. We have sat in those labs, "
       "in Tier-2/3 colleges, and watched classmates who knew the logic "

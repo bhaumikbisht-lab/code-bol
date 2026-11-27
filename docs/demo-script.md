@@ -66,5 +66,5 @@ voice-to-text is the whole point.
 - [ ] Video is **3:00 or shorter** (aim 2:30).
 - [ ] Voice is clear, no background fan/TV noise.
 - [ ] The mic → transcript → code → explanation flow is shown **without cuts**.
-- [ ] Upload as **Unlisted** (or Public) on YouTube, title: “Code Bol — Bol ke seekho | Scaler x Wispr Flow Round 2”.
-- [ ] Copy the YouTube link into the Scaler submission form (item 2).
+- [ ] Upload as **Unlisted** (or Public) on YouTube, title: “Code Bol — Bol ke seekho”.
+- [ ] Copy the YouTube link into the submission form (item 2).

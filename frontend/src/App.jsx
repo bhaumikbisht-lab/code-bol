@@ -246,7 +246,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        Team “The Traingle” — Bhaumik Bisht, Shivani, Vinit • React + FastAPI + Gemini •
+        Team “The Traingle” — Bhaumik Bisht, Shivani Bomble, Vinit Jadhav • React + FastAPI + Gemini •
         Bina API key ke demo mode me chalta hai.
       </footer>
     </div>

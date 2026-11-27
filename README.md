@@ -3,7 +3,7 @@
 A voice-first prototype for Tier-2/3 engineering students in India: **speak a programming
 problem in Hindi / Hinglish, get working Python code, explained line by line in your own language.**
 
-Built for **Scaler x Wispr Flow — Round 2** (Build for Bharat). One core flow, end to end.
+One core flow, end to end.
 Not a full product — one flow that works.
 
 Team “The Traingle”: **Bhaumik Bisht, Shivani, Vinit**.

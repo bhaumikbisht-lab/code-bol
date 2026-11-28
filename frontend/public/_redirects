@@ -2,7 +2,7 @@
 # Expected backend URL: https://code-bol-backend.onrender.com
 # VERIFY after the Render deploy: if Render gave a different URL, update
 # the line below to the real one and push again — Netlify rebuilds on push.
-/api/*  https://code-bol-backend.onrender.com/:splat  200
+/api/*  https://code-bol-backend.onrender.com/api/:splat  200
 
 # SPA fallback (single-page app: serve index.html for any other path).
 /*  /index.html  200
